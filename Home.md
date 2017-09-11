@@ -1,1 +1,1 @@
- 
+There is no wiki.
